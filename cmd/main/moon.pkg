@@ -1,0 +1,5 @@
+import {
+  "GitOfUser/moonpine",
+}
+
+pkgtype(kind: "executable")
