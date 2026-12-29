@@ -1,0 +1,4 @@
+// Root package: the public library surface of MoonPine.
+import {
+  "moonbitlang/core/json",
+}
